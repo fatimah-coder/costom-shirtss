@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Shirt Studio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #f9f9f9, #e0f7fa);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(to right, #00695c, #26a69a);
+            color: #fff;
+            padding: 30px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+        header h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 48px;
+            margin: 0;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #ffffffcc;
+            margin: 20px;
+            border-radius: 25px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero img {
+            width: 240px;
+            border-radius: 25px;
+            margin-bottom: 20px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+        .product {
+            background: #ffffffcc;
+            padding: 20px;
+            text-align: center;
+            border-radius: 25px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .product img {
+            width: 100%;
+            border-radius: 20px;
+        }
+        .order-button {
+            background: linear-gradient(to right, #00796b, #26a69a);
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        .order-button:hover {
+            background: linear-gradient(to right, #004d40, #00796b);
+        }
+        .about {
+            padding: 50px 20px;
+            text-align: center;
+            background-color: #ffffffcc;
+            margin: 20px;
+            border-radius: 25px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 20px;
+        }
+        .feature {
+            background: #ffffffcc;
+            padding: 20px;
+            border-radius: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .contact {
+            background: linear-gradient(to right, #004d40, #00796b);
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Custom Shirt Studio</h1>
+    </header>
+
+    <section class="hero">
+        <img src="C:\Users\muzam\Pictures\Camera Roll\fatima\New folder\images.jpg" alt="Hero Image">
+        <h2>Handmade Embroidery & Custom Prints</h2>
+        <p>Create your unique style with our premium custom shirts designed with love.</p>
+        <a href="https://wa.me/923295596010?text=I%20want%20to%20order%20a%20custom%20designed%20shirt" class="order-button">Order Now on WhatsApp</a>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <h3>Premium Quality</h3>
+            <p>High-quality fabrics and threads to give a luxurious feel.</p>
+        </div>
+        <div class="feature">
+            <h3>Handcrafted Designs</h3>
+            <p>Every embroidery is handmade with intricate details.</p>
+        </div>
+        <div class="feature">
+            <h3>Custom Prints</h3>
+            <p>Your unique ideas brought to life with creative prints.</p>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="product">
+            <img src="C:\Users\muzam\Pictures\Camera Roll\fatima\New folder\download (6).jpg" alt="Printed Shirt">
+            <h3>Custom Printed Shirt</h3>
+            <p>Price: Rs 900</p>
+            <a href="https://wa.me/923295596010?text=I%20want%20to%20order%20Custom%20Printed%20Shirt" class="order-button">Order Now</a>
+        </div>
+        <div class="product">
+            <img src="C:\Users\muzam\Pictures\Camera Roll\fatima\New folder\images.jpg" alt="Embroidered Shirt">
+            <h3>Hand Embroidered Shirt</h3>
+            <p>Price: Rs 1,500</p>
+            <a href="https://wa.me/923295596010?text=I%20want%20to%20order%20Hand%20Embroidered%20Shirt" class="order-button">Order Now</a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I am a Textile Designer passionate about creating unique hand-embroidered and custom printed shirts. Every design is crafted with love and care to give you a premium and personalized look.</p>
+    </section>
+
+    <footer class="contact">
+        <p>Contact us on WhatsApp: 0329-5596010</p>
+        <p>&copy; 2025 Custom Shirt Studio</p>
+    </footer>
+</body>
+</html>
